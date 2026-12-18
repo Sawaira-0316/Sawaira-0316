@@ -1,5 +1,6 @@
-### Hi there, I'm Sawaira 👋  
-**Generative AI • Agentic AI • RAG • Vector Databases • Autonomous AI Systems**
+### Hi there, I'm Sawaira  Asghar👋  
+**
+AI Engineer | Agentic AI, RAG & Multi-Agent Systems | LangGraph, LangChain, Python, FastAPI | Building Practical AI Applications | **
 
 [![Github](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github&logoColor=white)](https://github.com/Sawaira-0316)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sawaira-goraya-ai/)
