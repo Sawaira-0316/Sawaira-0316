@@ -45,13 +45,22 @@ My long-term goal is to become a **top-tier AI Research & Agentic Systems Engine
 
 - Generative AI  
 - RAG Pipelines  
-- Vector Stores (FAISS, Chroma)  
+- Vector Stores (FAISS, Chroma, Qdrant)  
 - LangChain & LangGraph  
 - AI Agents & Tool Calling  
 - Prompt Engineering  
 - Knowledge-Based AI Systems  
 
 ---
+
+## 🎯 Core AI Capabilities
+
+![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-0A66C2?style=for-the-badge)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent-AI%20Systems-6E40C9?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector%20DBs-FAISS%20%7C%20Chroma%20%7C%20Qdrant-00897B?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-Orchestration-111827?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Tool%20Calling-FF6F00?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-2E7D32?style=for-the-badge)
 
 ## 🧰 AI Stack & Tools
 
