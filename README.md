@@ -55,35 +55,58 @@ My long-term goal is to become a **top-tier AI Research & Agentic Systems Engine
 
 ## 🧰 AI Stack & Tools
 
-### 🧠 Core AI & LLMs
 
+### 🧠 Core AI, LLMs & Agents
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FF9D00?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-111827?style=flat)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-FF6F00?style=flat)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-2E7D32?style=flat)
 
-### 📚 Vector Databases & Search
-
+### 📚 Vector Databases, RAG & Search
 ![FAISS](https://img.shields.io/badge/FAISS-0052CC?style=flat)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-0C8CE9?style=flat)
-![Vector Search](https://img.shields.io/badge/Vector%20Search-Semantic-000000?style=flat)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-Pipelines-0A66C2?style=flat)
+![HyDE](https://img.shields.io/badge/HyDE-Retrieval-6E40C9?style=flat)
+![Semantic Search](https://img.shields.io/badge/Semantic%20Search-Embeddings-000000?style=flat)
+
+### 🤖 Machine Learning & Deep Learning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![XTTS v2](https://img.shields.io/badge/Voice%20AI-XTTS%20v2-5C2D91?style=flat)
 
 ### ⚙️ Backends & APIs
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-000000?style=flat)
-![REST](https://img.shields.io/badge/REST-API-FF6F00?style=flat)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST-API-FF6F00?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ### 🧪 Data & Storage
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-### 🛠️ Dev & Ops
-
+### ☁️ Cloud, MLOps & Dev Tools
+![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20Bedrock-FF9900?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ---
 
