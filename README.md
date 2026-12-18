@@ -1,56 +1,22 @@
-### Hi there, I'm Sawaira  Asghar👋  
-**
-AI Engineer | Agentic AI, RAG & Multi-Agent Systems | LangGraph, LangChain, Python, FastAPI | Building Practical AI Applications | **
+### Hi there, I'm Sawaira 👋  
+**AI Engineer | Agentic AI, RAG & Multi-Agent Systems | LangGraph, LangChain, Python, FastAPI**
 
-[![Github](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github&logoColor=white)](https://github.com/Sawaira-0316)
+[![GitHub](https://img.shields.io/badge/-GitHub-000?style=flat&logo=github&logoColor=white)](https://github.com/Sawaira-0316)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sawaira-goraya-ai/)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/sawaira_/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://www.instagram.com/sawaira05/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sawairaasghar05@gmail.com
-)
+[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sawairaasghar05@gmail.com)
 
 ---
 
 ## 🧠 About Me
 
-I’m **Sawaira**, a **Generative AI & Agentic AI Engineer** specializing in:
+I’m **Sawaira**, an **AI Engineer** with 2.5+ years of production experience building **Agentic AI, RAG, and Multi-Agent Systems** that solve real-world problems—not just demos.
 
-- ✅ **Retrieval-Augmented Generation (RAG)**
-- ✅ **Vector Databases & Semantic Search**
-- ✅ **Multi-Agent AI Systems**
-- ✅ **Autonomous AI Workflows**
-- ✅ **Knowledge-Driven AI Applications**
-
-My work focuses on building **real production-level AI systems** that can:
-- Understand large knowledge bases  
-- Retrieve relevant information intelligently  
-- Reason step-by-step  
-- Use tools  
-- Store memory  
-- Take autonomous actions  
-
-My long-term goal is to become a **top-tier AI Research & Agentic Systems Engineer** working on intelligent decision-making systems.
-
-## 🌱 Current Research Focus
-
-- 🔹 Multi-Agent Architectures  
-- 🔹 Advanced RAG Optimization  
-- 🔹 Vector Similarity Search  
-- 🔹 Tool-Using AI Agents  
-- 🔹 Autonomous Task Execution  
-- 🔹 Knowledge-Augmented LLMs  
-
----
-
-## 💬 Ask Me About
-
-- Generative AI  
-- RAG Pipelines  
-- Vector Stores (FAISS, Chroma, Qdrant)  
-- LangChain & LangGraph  
-- AI Agents & Tool Calling  
-- Prompt Engineering  
-- Knowledge-Based AI Systems  
+- **Working on:** Production RAG pipelines, stateful multi-agent workflows & end-to-end AI apps
+- **Production impact:** 10,000+ req/day • <300ms latency • 40% cost reduction
+- **Collaborating on:** Agentic workflows, MCP integrations & applied LLM tooling
+- **Looking for:** Remote **AI/ML Engineer** & **Full Stack AI Engineer** roles
+- **Ask me about:** RAG from first principles, Vector DBs (FAISS, Chroma, Qdrant), LangGraph, FastAPI & AWS
 
 ---
 
