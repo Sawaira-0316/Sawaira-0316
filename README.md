@@ -122,11 +122,8 @@ My long-term goal is to become a **top-tier AI Research & Agentic Systems Engine
 ### 🔝 Top Contributed Repos
 ![](https://github-contributor-stats.vercel.app/api?username=Sawaira-0316&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
 
-### ✍️ Philosophy
-> *"First build it from first principles, then optimize it for production."*
->
-> ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sawaira-0316&theme=shadow_blue&no-frame=true&no-bg=true&margin-w=6&column=6)
+
+
 
 ## 📊 GitHub Activity
 
